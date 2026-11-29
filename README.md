@@ -1,10 +1,6 @@
 # SlotFinder: Simple Calendar & Booking System (Console Version)
 
 **OOP 101 - Object-Oriented Programming | Group 10 | BSIT 2109**
-Batangas State University - The National Engineering University, Alangilan Campus
-College of Informatics and Computing Sciences | 1st Semester, AY 2026-2027
-
----
 
 ## 1. Project Title
 
